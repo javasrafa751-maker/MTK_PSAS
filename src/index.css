@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Orbitron', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #050811;
+    font-family: var(--font-sans);
+    color: #e2e8f0;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes criticalBlink {
+  0%, 100% {
+    opacity: 0.18;
+  }
+  50% {
+    opacity: 0.72;
+  }
+}
+
+.cyber-critical-vignette {
+  box-shadow: inset 0 0 90px rgba(239, 68, 68, 0.85);
+  border: 2px solid rgba(248, 113, 113, 0.65);
+  animation: criticalBlink 0.75s ease-in-out infinite;
+}
+
+@keyframes glitchJitter {
+  0%, 88%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  90% {
+    transform: translate3d(-4px, 1px, 0);
+    opacity: 0.55;
+  }
+  94% {
+    transform: translate3d(4px, -1px, 0);
+    opacity: 0.45;
+  }
+  97% {
+    transform: translate3d(-2px, 0, 0);
+    opacity: 0.5;
+  }
+}
+
+.cyber-level3-glitch {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(217, 70, 239, 0.08) 0px,
+    rgba(217, 70, 239, 0.08) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  animation: glitchJitter 2.4s steps(2, end) infinite;
+}
+
+@keyframes defeatFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.cyber-defeat-fade {
+  animation: defeatFadeIn 0.75s ease-out forwards;
+}

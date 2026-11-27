@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Escape: The Function Code",
+  "description": "Game edukasi 3D First-Person Escape Room bertema laboratorium cyberpunk untuk memecahkan teka-teki enkripsi matematika fungsi, komposisi fungsi, dan invers fungsi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
